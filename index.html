@@ -299,7 +299,7 @@ dialog[open]{animation:up .25s cubic-bezier(.2,.8,.2,1)}
 .folder-slot{min-width:0;display:grid;isolation:isolate}
 .folder-slot:nth-child(1){--folder-angle:-1.2deg}.folder-slot:nth-child(2){--folder-angle:.8deg}.folder-slot:nth-child(3){--folder-angle:-.6deg}
 .folder{transform:rotate(var(--folder-angle,0deg))}
-@media (hover:hover){.folder-slot:hover>.folder{transform:translateY(-3px) rotate(var(--folder-angle,0deg))}}
+@media (hover:hover){.folder-slot:hover>.folder{transform:rotate(0) translateY(-3px)}}
 .folder:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .folder .kind{font:700 10.5px/1.3 var(--label);letter-spacing:.12em;text-transform:uppercase;color:#6E5424}
 .folder h3{margin:8px 0 8px;font-size:23px}
