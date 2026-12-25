@@ -290,12 +290,14 @@ dialog[open]{animation:up .25s cubic-bezier(.2,.8,.2,1)}
 .contacts .btn{height:42px}
 
 /* case folders overview */
+.case-overview{filter:none}
+@media (hover:hover){.item.case-overview:hover>.pin{transform:none}}
 .folders{display:grid;grid-template-columns:1fr;gap:30px}
 @media (min-width:680px){.folders{grid-template-columns:repeat(2,1fr);gap:30px 22px}}
 .folder{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:block;background:#E5C98E;padding:22px 16px 18px;margin-top:18px;box-shadow:0 2px 1px rgba(40,30,10,.18),0 10px 16px rgba(40,30,10,.16);transition:transform .15s}
 .folder::before{content:attr(data-tab);position:absolute;top:-22px;left:0;height:22px;padding:0 14px;display:flex;align-items:center;background:#E5C98E;font:700 10.5px/1 var(--label);letter-spacing:.12em;text-transform:uppercase;clip-path:polygon(0 0,88% 0,100% 100%,0 100%)}
 .folder:nth-child(1){transform:rotate(-1.2deg)}.folder:nth-child(2){transform:rotate(.8deg)}.folder:nth-child(3){transform:rotate(-.6deg)}
-.folder:hover{transform:rotate(0) translateY(-3px)}
+@media (hover:hover){.folder:hover{transform:rotate(0) translateY(-3px)}}
 .folder:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .folder .kind{font:700 10.5px/1.3 var(--label);letter-spacing:.12em;text-transform:uppercase;color:#6E5424}
 .folder h3{margin:8px 0 8px;font-size:23px}
@@ -529,7 +531,7 @@ html.lock,html.lock body{overflow:hidden}
 
   <!-- CASES OVERVIEW -->
   <div class="section-title item" id="cases"><span class="cut b">ДЕЛА</span><span class="hand">четыре разных старта</span></div>
-  <section class="item">
+  <section class="item case-overview">
     <div class="folders" id="folders"></div>
     <span class="pin c" style="top:4px"></span>
   </section>
