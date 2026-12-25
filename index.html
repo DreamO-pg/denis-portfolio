@@ -49,7 +49,7 @@ a{color:inherit}
 .topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--paper);border-bottom:2px solid var(--ink);box-shadow:0 2px 0 rgba(27,26,23,.12)}
 .topbar .case{font:900 19px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
 .topbar .sub{color:var(--muted);display:none}
-.topbar .sub{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar .sub{display:block;min-width:0;white-space:normal}
 @media (max-width:420px){.topbar .sub{font-size:9.5px;letter-spacing:.08em}}
 
 /* board */
@@ -264,6 +264,10 @@ dialog[open]{animation:up .25s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* ===== v6 additions ===== */
 /* dossier */
+#dossier{filter:none}
+#dossier>.paper{box-shadow:0 2px 1px rgba(40,30,10,.18),0 10px 18px rgba(40,30,10,.14)}
+#dossier.in>.paper{animation:none}
+@media (hover:hover){#dossier:hover>.paper{transform:none}}
 .dossier{display:grid;grid-template-columns:1fr;gap:22px}
 @media (min-width:620px){.dossier{grid-template-columns:200px 1fr;gap:28px}}
 .polaroid{position:relative;justify-self:center;width:190px;background:#fff;padding:10px 10px 38px;box-shadow:0 2px 2px rgba(0,0,0,.12),0 10px 18px rgba(40,30,10,.18);transform:rotate(-3deg)}
@@ -455,7 +459,7 @@ html.lock,html.lock body{overflow:hidden}
 
 <header class="topbar">
   <span class="case">Досье</span>
-  <span class="label sub">Денис Петухов · Project Manager</span>
+  <span class="label sub">Денис Петухов · Менеджер проектов эффективности</span>
 </header>
 
 <main class="board" id="board">
@@ -471,14 +475,14 @@ html.lock,html.lock body{overflow:hidden}
         <div class="row"><span class="cut y">Четыре</span><span class="cut s underline">дела</span></div>
         <div class="row"><span class="cut b">ОДНОГО ПМ</span></div>
       </div>
-      <div class="who"><b>Денис Петухов</b>Project Manager · почти 5 лет в IT</div>
+      <div class="who"><b>Денис Петухов</b>Менеджер проектов эффективности · почти 5 лет в IT</div>
       <div class="teaser label">Проблема · Процесс · Идея · Продукт</div>
     </div>
     <span class="tape tl"></span>
   </section>
 
   <!-- DOSSIER -->
-  <section class="item tilt-r" id="dossier">
+  <section class="item" id="dossier">
     <div class="paper">
       <div class="panel-h label">Досье<span class="r"><span class="stamp">открыт к предложениям</span></span></div>
       <div class="dossier">
@@ -491,7 +495,7 @@ html.lock,html.lock body{overflow:hidden}
         </div>
         <div>
           <h2 class="name-h">Денис Петухов</h2>
-          <p class="role-l">Project Manager · почти 5 лет в IT</p>
+          <p class="role-l">Менеджер проектов эффективности · почти 5 лет в IT</p>
           <dl class="fields">
             <dt>Сферы</dt><dd>FinTech, B2B, HR-tech</dd>
             <dt>Мотив</dt><dd>Докапываюсь до технических деталей: нахожу, исследую и чиню то, что мешает пользователям</dd>
@@ -505,7 +509,7 @@ html.lock,html.lock body{overflow:hidden}
             <li><span class="when">Т-Банк · 08.2021</span><b>Администратор процессов обучения</b><span class="what">Точка входа в IT. Курсы, тесты, планы обучения и мероприятия на WebTutor. Сам сделал HTML-шаблон уведомлений с комментариями — коллегам оставалось подставить текст.</span></li>
             <li><span class="when">Т-Банк · 2022</span><b>Руководитель группы, ~20 человек</b><span class="what">Команда администраторов обучения. Оптимизация команды и два переезда платформы.</span></li>
             <li><span class="when">Т-Банк · 2023</span><b>Менеджер автоматизации процессов обучения</b><span class="what">Проектная работа: передача поддержки, ролевая модель доступов, бот с LLM/RAG.</span></li>
-            <li class="now"><span class="when">LIFE PAY · 09.2025 — сейчас</span><b>Project Manager</b><span class="what">Воронка продлений в amoCRM, дашборды для руководителей, направление работы с оттоком с нуля.</span></li>
+            <li class="now"><span class="when">LIFE PAY · 09.2025 — сейчас</span><b>Менеджер проектов эффективности</b><span class="what">Воронка продлений в amoCRM, дашборды для руководителей, направление работы с оттоком с нуля.</span></li>
           </ol>
           <div class="totals">
             <div><b>≈1,2 млн ₽</b><span>в месяц — оптимизация команды: 18–20 человек вместо 50, SLA 95%</span></div>
@@ -542,7 +546,7 @@ html.lock,html.lock body{overflow:hidden}
         <div class="row"><span class="cut y">Новое дело</span></div>
         <div class="row"><span class="cut o circled">ваше?</span></div>
       </div>
-      <p>Проблема, новый процесс или просто идея — возьму любое. Ищу роль Project Manager в FinTech или B2B.</p>
+      <p>Проблема, новый процесс или просто идея — возьму любое. Ищу роль менеджера проектов эффективности в FinTech или B2B.</p>
       <div class="cta">
         <a class="btn y" href="https://t.me/dreamosttwo" target="_blank" rel="noopener">✓ Написать в Telegram</a>
         <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dpl19.98g@gmail.com" target="_blank" rel="noopener" title="Написать на dpl19.98g@gmail.com">Почта</a>
@@ -637,7 +641,7 @@ const CASES=[
    {t:"Передать",d:"один контур",viz:"route",p:"Передал поддержку целевой команде. После передачи команду поддержки оптимизировали."}
   ],
   verdict:{big:"500",unit:"тыс. ₽",line:"в месяц экономии после передачи и оптимизации поддержки",text:"Главное — поддержку передали целевой команде без потери качества: сотрудники переезда не заметили. Всё работает в одном контуре — по описанным процессам, скриптам и чистым маршрутам."}},
- {id:"case3",no:3,kind:"Ничего нет — есть идея",title:"Отток с нуля",where:"LIFE PAY · 2026 · Project Manager",stamp:"открыто",open:true,
+ {id:"case3",no:3,kind:"Ничего нет — есть идея",title:"Отток с нуля",where:"LIFE PAY · 2026 · Менеджер проектов эффективности",stamp:"открыто",open:true,
   teaser:"Направления удержания нет. Есть идея — видеть уход клиента заранее.",
   fabula:"Клиенты уходили, но работы с оттоком как направления не было: ни метрик, ни процесса, ни понимания причин. Была идея — научиться видеть уход заранее. Я выстроил направление с нуля.",
   ev:[
